@@ -1,7 +1,3 @@
-# ==============================
-# PERSONAL EXPENSE TRACKER
-# ==============================
-
 expenses = []
 
 # Set Monthly Budget
